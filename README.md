@@ -1,3 +1,5 @@
+
+
 # n8n-nodes-deno-code
 
 ![cover.png](./assets/cover.png)
@@ -29,7 +31,7 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 ## Compatibility
 
 * Tested against n8n version: 1.37.3
-* Tested against Deno version: 1.42.4
+* Tested against Deno version: 1.43.3
 
 ### Docker 
 
